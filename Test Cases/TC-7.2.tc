@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa edit nama dan phone.</description>
+   <name>TC-7.2</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>26799608-9f98-455c-b388-67527bdfad66</testCaseGuid>
+</TestCaseEntity>

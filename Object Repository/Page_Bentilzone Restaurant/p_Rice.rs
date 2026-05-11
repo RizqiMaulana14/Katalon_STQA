@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_Rice</name>
+   <tag></tag>
+   <elementGuidId>a6088dad-0b40-4ccc-8f0b-561955ceacda</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.rounded-lg.bg-btnOverlay:nth-child(8) p.text-textColor.text-base</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-lg ') and contains(concat(' ', normalize-space(@class), ' '), ' bg-btnOverlay ') and (position() = 8)]//p[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-textColor ') and contains(concat(' ', normalize-space(@class), ' '), ' text-base ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Rice&quot;s</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>fa4dcc9e-7fea-4f0f-a4d7-9131abed816f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-base text-textColor group-hover:text-white </value>
+      <webElementGuid>e1068135-8bfd-4169-9df8-ad5c578a12db</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Rice</value>
+      <webElementGuid>8a5aa7b9-13f9-41eb-a287-3a92163f3b12</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-7679f10e4897a0383ba75b96d6f60413</value>
+      <webElementGuid>e6ca5728-59f4-483f-a779-d96bfaf90b4a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-lg ') and contains(concat(' ', normalize-space(@class), ' '), ' bg-btnOverlay ') and (position() = 8)]//p[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-textColor ') and contains(concat(' ', normalize-space(@class), ' '), ' text-base ')]</value>
+      <webElementGuid>dccc4251-1177-4173-bcdf-e7fc1c7f8760</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-lg ') and contains(concat(' ', normalize-space(@class), ' '), ' bg-btnOverlay ') and (position() = 8)]//p[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-textColor ') and contains(concat(' ', normalize-space(@class), ' '), ' text-base ')]</value>
+      <webElementGuid>995e90d6-53df-4ca8-afeb-6c2467bddeb0</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'Rice' or . = 'Rice')]</value>
+      <webElementGuid>474175fa-6bb5-4a28-bac5-973b957a4253</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

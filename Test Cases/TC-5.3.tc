@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa proses klik tombol &quot;Pay Now&quot;.</description>
+   <name>TC-5.3</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>e59ca2ff-f13a-4a55-967c-1c75f5c83439</testCaseGuid>
+</TestCaseEntity>

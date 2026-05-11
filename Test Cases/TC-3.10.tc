@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa apakah klik kategori menampilkan kategori curry.</description>
+   <name>TC-3.10</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>13e6ff93-bbb4-4812-9a25-fecf14d750df</testCaseGuid>
+</TestCaseEntity>

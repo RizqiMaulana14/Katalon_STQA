@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa jika field kosong.</description>
+   <name>TC-8.3</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a10f3160-57b5-41e9-b67f-e55c6e0e4cca</testCaseGuid>
+</TestCaseEntity>

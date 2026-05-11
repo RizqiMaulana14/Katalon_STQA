@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa tampilan cart saat kosong.</description>
+   <name>TC-4.3</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b86a5400-a111-4fd7-9dc4-227c0012d2e0</testCaseGuid>
+</TestCaseEntity>

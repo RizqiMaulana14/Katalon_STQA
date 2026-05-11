@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa apakah klik kategori menampilkan kategori fruit.</description>
+   <name>TC-3.4</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>87ee836a-bf9b-4082-af71-7c022d21667c</testCaseGuid>
+</TestCaseEntity>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_Fish</name>
+   <tag></tag>
+   <elementGuidId>4c506f6b-d8a3-4ae3-a295-0337e677ae98</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.rounded-lg.bg-btnOverlay:nth-child(7) p.text-textColor.text-base</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-lg ') and contains(concat(' ', normalize-space(@class), ' '), ' bg-btnOverlay ') and (position() = 7)]//p[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-textColor ') and contains(concat(' ', normalize-space(@class), ' '), ' text-base ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Fish&quot;s</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>4a8d9265-e800-43fe-8113-324b4c2109bb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-base text-textColor group-hover:text-white </value>
+      <webElementGuid>d5dc3f40-84dd-4287-988c-1c42642392fe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Fish</value>
+      <webElementGuid>56999ada-3415-4be7-b9f0-2a7fdc3f0ba3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-c972cdff5d13dbe85e2822b3eee2b9e7</value>
+      <webElementGuid>883a9201-40f8-475b-bcea-735249d23c77</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-lg ') and contains(concat(' ', normalize-space(@class), ' '), ' bg-btnOverlay ') and (position() = 7)]//p[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-textColor ') and contains(concat(' ', normalize-space(@class), ' '), ' text-base ')]</value>
+      <webElementGuid>54729548-0a87-4996-a487-194a9b6962b5</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-lg ') and contains(concat(' ', normalize-space(@class), ' '), ' bg-btnOverlay ') and (position() = 7)]//p[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-textColor ') and contains(concat(' ', normalize-space(@class), ' '), ' text-base ')]</value>
+      <webElementGuid>43df835b-3a28-45d2-907e-37917d402711</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'Fish' or . = 'Fish')]</value>
+      <webElementGuid>fc50fa18-b009-45d8-9c29-311424e99a1c</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

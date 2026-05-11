@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa input data pembayaran.</description>
+   <name>TC-5.2</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3b21a55a-e225-4b2e-9f22-e162114ac8aa</testCaseGuid>
+</TestCaseEntity>

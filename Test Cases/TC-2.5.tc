@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa apakah data menu sesuai dari database.</description>
+   <name>TC-2.5</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fad4b41a-ccf0-411d-816b-b6c354bf1942</testCaseGuid>
+</TestCaseEntity>

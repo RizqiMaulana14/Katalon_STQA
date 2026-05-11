@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa login menggunakan GitHub.</description>
+   <name>TC-6.5</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f9ebb815-a76f-4c21-8ba4-a48d742a6a9d</testCaseGuid>
+</TestCaseEntity>

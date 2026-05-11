@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa registrasi dengan data kosong.</description>
+   <name>TC-9.2</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>aa66cb43-4fce-49eb-887e-ff559fab49d6</testCaseGuid>
+</TestCaseEntity>

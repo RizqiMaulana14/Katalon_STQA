@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa jika data pembayaran kosong atau tidak valid.</description>
+   <name>TC-5.4</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ef227380-153e-4d5d-983a-ab91dfc2678d</testCaseGuid>
+</TestCaseEntity>

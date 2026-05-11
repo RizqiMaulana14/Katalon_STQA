@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa login menggunakan Google.</description>
+   <name>TC-6.4</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>a0871278-c9f5-41f3-a87f-e193687395ff</testCaseGuid>
+</TestCaseEntity>

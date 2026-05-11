@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa pengiriman pesan.</description>
+   <name>TC-8.5</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>82360480-3926-4288-8e7b-92f5fa9287e6</testCaseGuid>
+</TestCaseEntity>

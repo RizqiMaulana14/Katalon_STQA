@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>p_Icecreams</name>
+   <tag></tag>
+   <elementGuidId>45005332-75ed-4578-bea2-8952aef5cf31</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>.rounded-lg.bg-btnOverlay:nth-child(6) p.text-textColor.text-base</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-lg ') and contains(concat(' ', normalize-space(@class), ' '), ' bg-btnOverlay ') and (position() = 6)]//p[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-textColor ') and contains(concat(' ', normalize-space(@class), ' '), ' text-base ')]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Icecreams&quot;s</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>p</value>
+      <webElementGuid>749bce54-a342-4a94-87b1-cbb6bafa2f96</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>text-base text-textColor group-hover:text-white </value>
+      <webElementGuid>0c6bf896-94a9-45cb-9d36-d36aa5827b96</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Icecreams</value>
+      <webElementGuid>a6f73208-3164-4988-abc6-ca95ad82c5ec</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-965b601f45ad8f982f71b0ed035f6803</value>
+      <webElementGuid>0a743110-e804-40c0-b35d-daab5b2f6d87</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-lg ') and contains(concat(' ', normalize-space(@class), ' '), ' bg-btnOverlay ') and (position() = 6)]//p[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-textColor ') and contains(concat(' ', normalize-space(@class), ' '), ' text-base ')]</value>
+      <webElementGuid>fe93fa22-074d-4188-bc32-f5f8bfa5d934</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@class and contains(concat(' ', normalize-space(@class), ' '), ' rounded-lg ') and contains(concat(' ', normalize-space(@class), ' '), ' bg-btnOverlay ') and (position() = 6)]//p[@class and contains(concat(' ', normalize-space(@class), ' '), ' text-textColor ') and contains(concat(' ', normalize-space(@class), ' '), ' text-base ')]</value>
+      <webElementGuid>7309639b-c8a6-41b5-bb12-9197085bf952</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//p[(text() = 'Icecreams' or . = 'Icecreams')]</value>
+      <webElementGuid>6b22fcac-2a1c-46ca-8e49-3444450dccf8</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

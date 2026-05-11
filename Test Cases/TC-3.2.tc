@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa apakah klik kategori menampilkan kategori menu.</description>
+   <name>TC-3.2</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>94541fc0-ac2f-412d-9949-17cddb752ed1</testCaseGuid>
+</TestCaseEntity>

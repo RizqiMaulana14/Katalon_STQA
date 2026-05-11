@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa apakah klik kategori menampilkan kategori ice cream.</description>
+   <name>TC-3.7</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>3c4a8f34-6f00-4c17-88f2-d7ac5e8f2848</testCaseGuid>
+</TestCaseEntity>

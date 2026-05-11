@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa register menggunakan GitHub.</description>
+   <name>TC-9.5</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4ecee308-1b19-4630-8e4d-baf05d6f3ff9</testCaseGuid>
+</TestCaseEntity>

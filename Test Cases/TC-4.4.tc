@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa update cart secara real-time.</description>
+   <name>TC-4.4</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>780eba3e-9988-4dfd-a481-1fca5b01710d</testCaseGuid>
+</TestCaseEntity>

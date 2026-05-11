@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>section_menu</name>
+   <tag></tag>
+   <elementGuidId>20a775d7-d198-46ee-a0c7-d87c6234c8ac</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>#menu</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//*[@id = 'menu']</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:text=&quot;Our Hot DishesMenuChickenFruitsSoft DrinksDessertsIcecreamsFishRiceCurryFRUITS 2&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>section</value>
+      <webElementGuid>c195c6a7-3ce3-4d3f-b3fa-9ffc973be4d2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>w-full my-5</value>
+      <webElementGuid>a37e99db-1b2f-4f74-833d-e65274ed9270</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>menu</value>
+      <webElementGuid>b67de3e1-6bd6-4d1b-84ff-079abfaea7c1</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Our Hot DishesMenuChickenFruitsSoft DrinksDessertsIcecreamsFishRiceCurryFRUITS 2fruits delicious item 2₵ 25294FRUITS 3fruits delicious item 3₵ 10855FRUITS 9fruits delicious item 9₵ 18671FRUITS 4fruits delicious item 4₵ 14532FRUITS 5fruits delicious item 5₵ 21954FRUITS 1fruits delicious item 1₵ 12236FRUITS 7fruits delicious item 7₵ 12199FRUITS 10fruits delicious item 10₵ 13955FRUITS 8fruits delicious item 8₵ 17003FRUITS 6fruits delicious item 6₵ 22377</value>
+      <webElementGuid>e53ac28d-c5c1-4e40-8c30-a97284d4e8cf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>parent</name>
+      <type>Main</type>
+      <value>md5.v1-8ce5bb77955b13832f6f356083650c6c</value>
+      <webElementGuid>f6b04456-07b0-44c9-b6cc-bce2a50aa61d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//*[@id = 'menu']</value>
+      <webElementGuid>588d5187-d05d-4a09-880e-982aa617ac5e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//*[@id = 'menu']</value>
+      <webElementGuid>bfe60999-daa7-486d-b2f6-3ca5de293af8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//section[@id = 'menu' and (text() = 'Our Hot DishesMenuChickenFruitsSoft DrinksDessertsIcecreamsFishRiceCurryFRUITS 2fruits delicious item 2₵ 25294FRUITS 3fruits delicious item 3₵ 10855FRUITS 9fruits delicious item 9₵ 18671FRUITS 4fruits delicious item 4₵ 14532FRUITS 5fruits delicious item 5₵ 21954FRUITS 1fruits delicious item 1₵ 12236FRUITS 7fruits delicious item 7₵ 12199FRUITS 10fruits delicious item 10₵ 13955FRUITS 8fruits delicious item 8₵ 17003FRUITS 6fruits delicious item 6₵ 22377' or . = 'Our Hot DishesMenuChickenFruitsSoft DrinksDessertsIcecreamsFishRiceCurryFRUITS 2fruits delicious item 2₵ 25294FRUITS 3fruits delicious item 3₵ 10855FRUITS 9fruits delicious item 9₵ 18671FRUITS 4fruits delicious item 4₵ 14532FRUITS 5fruits delicious item 5₵ 21954FRUITS 1fruits delicious item 1₵ 12236FRUITS 7fruits delicious item 7₵ 12199FRUITS 10fruits delicious item 10₵ 13955FRUITS 8fruits delicious item 8₵ 17003FRUITS 6fruits delicious item 6₵ 22377')]</value>
+      <webElementGuid>368562e3-63b9-4359-9a4e-8282b5dc5789</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa validasi email.</description>
+   <name>TC-8.2</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>501f1064-daba-4482-9981-ef4a9384f26e</testCaseGuid>
+</TestCaseEntity>

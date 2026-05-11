@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa apakah kategori ditampilkan.</description>
+   <name>TC-3.1</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>b87c0809-6021-4108-9141-1f0bf7b3d0a4</testCaseGuid>
+</TestCaseEntity>

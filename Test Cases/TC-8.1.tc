@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa pengisian semua field.</description>
+   <name>TC-8.1</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>46f69f0b-7936-41bf-8df9-2bc5fb7b1952</testCaseGuid>
+</TestCaseEntity>

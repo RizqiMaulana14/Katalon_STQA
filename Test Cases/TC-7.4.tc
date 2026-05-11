@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa validasi format file.</description>
+   <name>TC-7.4</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>8c1e2185-0d68-49cc-b62a-1f981991d90d</testCaseGuid>
+</TestCaseEntity>

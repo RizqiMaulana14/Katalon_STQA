@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa apakah harga tampil.</description>
+   <name>TC-2.3</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>6de848da-1e1d-4d71-86e7-6ddc95db5664</testCaseGuid>
+</TestCaseEntity>

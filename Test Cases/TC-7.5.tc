@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description>Memeriksa penyimpanan data profile.</description>
+   <name>TC-7.5</name>
+   <tag></tag>
+   <comment></comment>
+   <origin>WEB_RECORDER</origin>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>4aa48583-47bb-400d-b7ce-dd0e0c0370bd</testCaseGuid>
+</TestCaseEntity>
